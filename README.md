@@ -1,1 +1,1 @@
-This is a readme file. I am completing the exercise.
+My space for various projects that I am working on.
